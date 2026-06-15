@@ -1,0 +1,62 @@
+.info-box {
+    padding: 14px 20px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(4px);
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    min-width: 160px;
+    text-align: center;
+    color: #334155;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+    pointer-events: none;
+    margin-top: 80px;
+}
+
+.info-box.visible {
+    opacity: 1;
+}
+
+.info-box b {
+    font-size: 1.05rem;
+    display: block;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.info-box .instruction {
+    color: #64748b;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.info-box img {
+    display: block;
+    margin: 10px auto 0 auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    max-width: 110px;
+    height: auto;
+    border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 768px) {
+
+    .info-box {
+        position: fixed;
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+
+        min-width: unset;
+        width: auto;
+
+        margin-top: 0;
+
+        z-index: 1000;
+
+        padding: 10px 14px;
+    }
+}
